@@ -14,8 +14,8 @@ well-tested, maintainable services.
 #### 🚀 Projects
 | Project | What it is | Stack |
 |---|---|---|
-| [**RoyalsMarket**](https://github.com/ajchandler39/royalsmarket) | Marketplace with listings, auctions & messaging, plus a documented REST API | Spring Boot 4 · PostgreSQL · Flyway · Testcontainers · Docker |
-| [**MartialArtsApp**](https://github.com/ajchandler39/MartialArtsApp) | Full-stack martial-arts technique library with video upload | Spring Boot · React · MySQL |
+| [**royals-market**](https://github.com/ajchandler39/royals-market) | Marketplace with listings, auctions & messaging, plus a documented REST API | Spring Boot 4 · PostgreSQL · Flyway · Testcontainers · Docker |
+| [**martial-arts-app**](https://github.com/ajchandler39/martial-arts-app) | Full-stack martial-arts technique library with video upload | Spring Boot · React · MySQL |
 | [**nps-parks-api**](https://github.com/ajchandler39/nps-parks-api) | REST API over U.S. National Park Service data | Spring Boot |
 
 #### 📫 Reach me
