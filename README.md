@@ -20,6 +20,7 @@ well-tested, maintainable services.
 
 #### 📫 Reach me
 - 📧 ajchandler39@gmail.com
+- 💼 [linkedin.com/in/alijah-chandler](https://www.linkedin.com/in/alijah-chandler)
 - 🐙 [@ajchandler39](https://github.com/ajchandler39)
 
 *Open to backend / full-stack Java roles.*
